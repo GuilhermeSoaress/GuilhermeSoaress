@@ -5,7 +5,7 @@
 
 ## About Me
 
-Hi there, I'm Guilherme Soares Rocha
+Hi there, I'm Guilherme Soares
 
 Software Engineer graduated from the **University of Brasília (UnB)**. I have a proven track record of delivering high-impact solutions, such as refactoring front-end architectures to significantly reduce **AWS operational costs** while improving code maintainability.
 
